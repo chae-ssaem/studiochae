@@ -126,6 +126,8 @@ button.tg{display:flex;justify-content:space-between;align-items:center;width:10
 .deco{height:100vh;height:100dvh;grid-template-rows:auto 40% minmax(0,1fr)}.deco>.desk{height:100%}.deco .tool .tabs{flex-wrap:nowrap}.deco .tool .tabs button{flex:1}}
 /* 작은 스티커도 가운데를 잡아 옮길 수 있게 버튼은 바깥으로 */
 .deco .hd.sz{right:-37px;bottom:-37px}.deco .hd.rm{left:-37px;top:-37px}
+/* 4:3, 16:10 태블릿에서 프레임 그림이 이름(오리지널, 캐릭터)을 가리지 않게 */
+@media(min-width:901px) and (max-aspect-ratio:17/10){.og .two,.ch .two{left:16%;bottom:23%}}
 </style></head>
 <body><div id="app"></div><div id="print"></div>
 <script type="application/json" id="seed">null</script>
